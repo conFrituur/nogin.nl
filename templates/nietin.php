@@ -7,11 +7,12 @@
     <title><?php echo ucfirst($name) ?> is nietin.nl</title>
     <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-    <link rel="stylesheet" href="/assets/css/nietin.css?v=19">
+    <link rel="stylesheet" href="/assets/css/nietin.css?v=21">
     <script src="/assets/js/theme.js?v=4"></script>
 </head>
 
 <body>
+<div class="ios-status-strip" aria-hidden="true"></div>
 <main class="page">
     <button type="button" id="theme-toggle" class="sun" title="Switch to dark mode" aria-label="Switch to dark mode"></button>
 

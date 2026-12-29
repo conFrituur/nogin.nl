@@ -42,7 +42,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     color: var(--navy);
     background: linear-gradient(to bottom, var(--sky-top) 0%, var(--sky-mid) 55%, var(--sky-low) 100%);
-    /* Safari fills its status bar and address bar areas with this colour (white without it) */
+    /* Safari fills its address bar area with this colour (white without it) */
     background-color: var(--sky-low);
 }
 
@@ -54,6 +54,26 @@ body {
     background: url(../stars.svg?v=2) 0 0 / 900px 700px;
     mask-image: linear-gradient(to bottom, #000, transparent);
     z-index: -3;
+}
+
+/* iOS Safari takes the notch colour from a fixed element at the top edge */
+.ios-status-strip {
+    display: none;
+    position: fixed;
+    inset: 0 0 auto;
+    height: 12px;
+    z-index: 10;
+    pointer-events: none;
+    background-color: var(--sky-top);
+    /* invisible, but Safari still samples the background colour */
+    mask-image: linear-gradient(transparent, transparent);
+}
+
+/* iOS only */
+@supports (-webkit-touch-callout: none) {
+    .ios-status-strip {
+        display: block;
+    }
 }
 
 .page {

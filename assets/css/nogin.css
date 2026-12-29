@@ -11,6 +11,7 @@
     --sky-top: #8fd3f4;
     --sky-mid: #c9f0ff;
     --sky-low: #fff1d6;
+    --bottom: #5fae5e; /* matches the grass */
     --card: rgba(255, 248, 232, 0.95);
     --card-shadow: rgba(18, 48, 74, 0.18);
     --cloud: rgba(255, 255, 255, 0.9);
@@ -23,13 +24,10 @@
     --sky-top: #0b1a33;
     --sky-mid: #172d52;
     --sky-low: #2e4470;
+    --bottom: #355535; /* matches the grass */
     --card: rgba(22, 36, 58, 0.95);
     --card-shadow: rgba(0, 0, 0, 0.35);
     --cloud: rgba(190, 205, 235, 0.18);
-}
-
-:root[data-theme="dark"] body {
-    background-color: var(--sky-top);
 }
 
 * {
@@ -43,7 +41,7 @@ body {
     color: var(--navy);
     background: linear-gradient(to bottom, var(--sky-top) 0%, var(--sky-mid) 55%, var(--sky-low) 100%);
     /* Safari fills its address bar area with this colour (white without it) */
-    background-color: var(--sky-low);
+    background-color: var(--bottom);
 }
 
 /* Stars, dark mode only */

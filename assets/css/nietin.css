@@ -118,6 +118,18 @@ body {
     z-index: -2;
 }
 
+/* iOS only: keep the whole glow below the notch area, which would cut it off */
+@supports (-webkit-touch-callout: none) {
+    .sun {
+        top: 28px;
+        width: 64px;
+        height: 64px;
+        box-shadow:
+                0 0 0 14px rgba(255, 233, 150, 0.45),
+                0 0 14px 12px rgba(255, 233, 150, 0.5);
+    }
+}
+
 .sun:hover {
     scale: 1.06;
 }
